@@ -1,37 +1,21 @@
 ```markdown
-# ¡Hola! 👋 Soy Cristian
+# ¡Hola! 👋 Soy Cristian Alas
 
-## 💻 Desarrollador de Software en formación
+## 💻 ## Sobre mí
 
-¡Bienvenido a mi perfil de GitHub! 🚀
+Soy estudiante de segundo año de Desarrollo de Software.
 
-Soy **Cristian**, estudiante de **Desarrollo de Software**, apasionado por la tecnología y el aprendizaje continuo. Me gusta desarrollar soluciones prácticas mediante la programación y seguir fortaleciendo mis conocimientos en el desarrollo de aplicaciones.
+## Habilidades
 
-## 👨‍💻 Sobre mí
+- Bases de datos con MySQL
+- Programación básica en Java
+- Modelado de datos
 
-- 🎓 Estudiante de **Desarrollo de Software**.
-- 🌱 Actualmente sigo aprendiendo nuevas tecnologías y buenas prácticas de programación.
-- 🎯 Mi objetivo es **aprender, crecer profesionalmente y participar en proyectos que me permitan adquirir experiencia**.
-- 💡 Disfruto crear aplicaciones web y resolver problemas mediante el desarrollo de software.
+## Proyectos académicos
 
-## 🚀 Tecnologías que conozco
+- Proyecto del Módulo 2.3: Base de datos para un restaurante.
 
-- 🐍 Python
-- 🗄️ SQL
-- 🌐 HTML
-- 🎨 CSS
+## Actualmente estoy aprendiendo
 
-## 📂 Proyectos
-
-En este perfil encontrarás algunos de mis **proyectos personales**, principalmente enfocados en el desarrollo de **aplicaciones web**, donde pongo en práctica mis conocimientos y continúo mejorando mis habilidades.
-
-## 📈 Siempre aprendiendo
-
-Creo que cada proyecto representa una oportunidad para aprender algo nuevo. Mi meta es seguir creciendo como desarrollador y contribuir en proyectos cada vez más desafiantes.
-
----
-
-### 🤝 ¡Gracias por visitar mi perfil!
-
-Siéntete libre de explorar mis repositorios. ¡Todo comentario o sugerencia siempre será bien recibido! ⭐
-```
+- Programación orientada a objetos
+- Git y GitHub
